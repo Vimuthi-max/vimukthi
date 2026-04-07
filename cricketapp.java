@@ -80,7 +80,7 @@ class Batsman extends Player {
     }
 }
 
-public class cricketapp {
+public class CricketApp {
     public static void main(String[] args) {
         // Create Batsmen (Example)
         Batsman b1 = new Batsman(10, "Virat Kohli", "India", 10);
